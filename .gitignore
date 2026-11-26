@@ -1,0 +1,13 @@
+# 辩论产物（本地生成，不入库）
+.zcode/
+debate.md
+
+# 备份文件
+*.bak
+*.bak-*
+*.bak_*
+
+# 系统杂项
+.DS_Store
+Thumbs.db
+desktop.ini
